@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TARZO TOPUP | Instant Game Credits &amp; Top-Up Store</title>
+  <meta name="description" content="TARZO TOPUP - Official gaming top-up storefront for Free Fire, PUBG Mobile, and other titles. Powered by live Fury Store catalog synchronization." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Glow Orbs -->
+  <div class="bg-orb orb-purple" aria-hidden="true"></div>
+  <div class="bg-orb orb-pink" aria-hidden="true"></div>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-logo" aria-label="TARZO TOPUP Home">
+        <span class="brand-badge">TT</span>
+        <span class="brand-text">TARZO <span class="accent-pink">TOPUP</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#games">Games</a>
+        <a href="#packages">Packages</a>
+        <a href="#order">Order Checkout</a>
+        <a href="#api-status">API &amp; Architecture</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/94704486076" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+          WhatsApp
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot" id="heroApiDot"></span>
+            <span id="heroApiStatusText">Fury Store API Sync: Standby (Awaiting Official Credentials)</span>
+          </div>
+          <h1>NEXT-GEN <span class="gradient-text">GAMING TOP-UP</span> STOREFRONT</h1>
+          <p class="hero-subtitle">
+            Fast, transparent digital top-ups for <strong>Free Fire</strong>, <strong>PUBG Mobile</strong>, and <strong>Other Games</strong>.
+            Built with live Fury Store catalog integration—zero fake pricing, direct Player UID verification, and instant WhatsApp order support.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#games" class="btn btn-primary">Select Your Game</a>
+            <a href="https://wa.me/94704486076?text=Hello%20TARZO%20TOPUP%2C%20I%20would%20like%20to%20inquire%20about%20game%20top-up%20packages." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              Order via WhatsApp (+94 70 448 6076)
+            </a>
+          </div>
+          <div class="trust-metrics">
+            <div class="metric-item">
+              <span class="metric-label">CATALOG SOURCE</span>
+              <span class="metric-value">Official Fury Store API</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">PRICING POLICY</span>
+              <span class="metric-value">100% Authentic &amp; Live</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">SUPPORT DESK</span>
+              <span class="metric-value">+94 70 448 6076</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="card-glow-border">
+            <div class="card-header-bar">
+              <span class="dot pink"></span>
+              <span class="dot purple"></span>
+              <span class="card-title-tag">LIVE STOREFRONT ENGINE</span>
+            </div>
+            <div class="hero-card-body">
+              <h3>Catalog &amp; Pricing Integrity Notice</h3>
+              <p>
+                TARZO TOPUP connects directly to the official <strong>Fury Store</strong> backend endpoint via secure Netlify Serverless Functions.
+              </p>
+              <ul class="integrity-list">
+                <li><span class="check-icon">&#10003;</span> No estimated, random, or dummy prices</li>
+                <li><span class="check-icon">&#10003;</span> API keys isolated in server environment variables</li>
+                <li><span class="check-icon">&#10003;</span> Direct WhatsApp dispatch for instant verification</li>
+              </ul>
+              <button type="button" id="refreshCatalogBtn" class="btn btn-outline-neon full-width">
+                Test Live API Sync
+              </button>
+              <p class="sync-feedback" id="syncFeedback" role="status"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Game Selection Section -->
+    <section id="games" class="section-block">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">STEP 01</span>
+          <h2>CHOOSE YOUR <span class="accent-pink">GAME</span></h2>
+          <p>Select a title below to load its dedicated Fury Store package catalog.</p>
+        </div>
+
+        <div class="game-selector-grid" role="tablist" aria-label="Supported Games">
+          <button type="button" class="game-card active" data-game="free-fire" role="tab" aria-selected="true">
+            <div class="game-card-banner ff-banner">
+              <span class="game-tag">BATTLE ROYALE</span>
+              <div class="game-emblem">FF</div>
+            </div>
+            <div class="game-card-info">
+              <h3>Free Fire</h3>
+              <p>Diamonds, Weekly &amp; Monthly Memberships, Level Up Pass</p>
+              <span class="select-indicator">Active Catalog &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="game-card" data-game="pubg-mobile" role="tab" aria-selected="false">
+            <div class="game-card-banner pubg-banner">
+              <span class="game-tag">TACTICAL SHOOTER</span>
+              <div class="game-emblem">PM</div>
+            </div>
+            <div class="game-card-info">
+              <h3>PUBG Mobile</h3>
+              <p>Unknown Cash (UC) &amp; Royale Pass Top-Up Packs</p>
+              <span class="select-indicator">Select Catalog &rarr;</span>
+            </div>
+          </button>
+
+          <button type="button" class="game-card" data-game="other-games" role="tab" aria-selected="false">
+            <div class="game-card-banner other-banner">
+              <span class="game-tag">MULTI-TITLE</span>
+              <div class="game-emblem">+</div>
+            </div>
+            <div class="game-card-info">
+              <h3>Other Games</h3>
+              <p>Mobile Legends, Valorant, COD Mobile &amp; Custom Requests</p>
+              <span class="select-indicator">Select Catalog &rarr;</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="section-block section-alt">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <span class="section-kicker">STEP 02</span>
+            <h2 id="activeGameHeading">FREE FIRE <span class="accent-purple">PACKAGES</span></h2>
+            <p id="activeGameSubtext">Official Fury Store package list and real-time pricing status.</p>
+          </div>
+          <div class="api-badge-box" id="catalogStatusBadge">
+            <span class="status-dot-warn"></span>
+            <span>API Not Connected — Prices Unavailable</span>
+          </div>
+        </div>
+
+        <!-- Warning Banner when API is not yet live -->
+        <div class="api-notice-banner" id="apiNoticeBanner">
+          <div class="notice-icon">!</div>
+          <div class="notice-text">
+            <strong>Live Fury Store API Pending Activation:</strong> Exact package names, quantities, and official prices are fetched directly from Fury Store. Because official API credentials are not yet configured on the server, prices are marked as <strong>Price Unavailable (Awaiting Fury Store API)</strong> rather than displaying unverified numbers. You can still select a package structure or submit your Player UID via WhatsApp for an immediate live quote.
+          </div>
+        </div>
+
+        <!-- Dynamic Packages Grid -->
+        <div class="packages-grid" id="packagesGrid" aria-live="polite">
+          <!-- Populated dynamically via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Ordering & Summary Section -->
+    <section id="order" class="section-block">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">STEP 03</span>
+          <h2>PLAYER DETAILS &amp; <span class="accent-pink">ORDER SUMMARY</span></h2>
+          <p>Enter your Player ID / UID, verify your selected package, and send your order directly to TARZO TOPUP on WhatsApp.</p>
+        </div>
+
+        <div class="checkout-grid">
+          <!-- Left: Player Input Form -->
+          <div class="panel-box">
+            <h3>1. Player &amp; Account Verification</h3>
+            <form id="orderForm" novalidate>
+              <div class="form-group">
+                <label for="selectedGameInput">Selected Game</label>
+                <input type="text" id="selectedGameInput" readonly value="Free Fire" />
+              </div>
+
+              <div class="form-group" id="customGameGroup" hidden>
+                <label for="customGameName">Specify Game Name (for Other Games)</label>
+                <input type="text" id="customGameName" placeholder="e.g., Mobile Legends, Valorant, COD Mobile" />
+              </div>
+
+              <div class="form-group">
+                <label for="playerUidInput">Player ID / UID <span class="required-star">*</span></label>
+                <input type="text" id="playerUidInput" placeholder="Enter your exact in-game Player ID / UID" required />
+                <small class="field-hint">Double-check your UID. Digital top-ups cannot be reversed once credited.</small>
+              </div>
+
+              <div class="form-group">
+                <label for="playerIgnInput">In-Game Name / Server (Optional)</label>
+                <input type="text" id="playerIgnInput" placeholder="e.g., TarzoGamer / Asia Server" />
+              </div>
+
+              <div class="form-group">
+                <label for="customerNoteInput">Additional Notes (Optional)</label>
+                <textarea id="customerNoteInput" rows="2" placeholder="Any specific request or payment method preference"></textarea>
+              </div>
+
+              <p class="form-error" id="formErrorMsg" role="alert"></p>
+            </form>
+          </div>
+
+          <!-- Right: Order Summary & WhatsApp Checkout -->
+          <div class="panel-box summary-panel">
+            <h3>2. Order Summary</h3>
+            <div class="summary-rows">
+              <div class="summary-row">
+                <span>Game</span>
+                <strong id="summaryGame">Free Fire</strong>
+              </div>
+              <div class="summary-row">
+                <span>Selected Package</span>
+                <strong id="summaryPackage">None selected</strong>
+              </div>
+              <div class="summary-row">
+                <span>Quantity / Denomination</span>
+                <strong id="summaryQuantity">—</strong>
+              </div>
+              <div class="summary-row">
+                <span>Player ID / UID</span>
+                <strong id="summaryUid" class="mono-text">Not entered</strong>
+              </div>
+              <div class="summary-divider"></div>
+              <div class="summary-row total-row">
+                <span>Official Price</span>
+                <strong id="summaryPrice" class="price-unavailable-text">Unavailable (Awaiting API)</strong>
+              </div>
+            </div>
+
+            <div class="summary-actions">
+              <button type="button" id="whatsappOrderBtn" class="btn btn-whatsapp btn-lg full-width">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                Place Order via WhatsApp
+              </button>
+              <p class="checkout-footnote">
+                Clicking above opens WhatsApp (<strong>+94 70 448 6076</strong>) with your pre-filled order details for confirmation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- API & Admin Architecture Section -->
+    <section id="api-status" class="section-block section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">SYSTEM ARCHITECTURE</span>
+          <h2>FURY STORE API &amp; <span class="accent-purple">ADMIN READINESS</span></h2>
+          <p>Engineered for secure Netlify serverless execution and modular backend expansion.</p>
+        </div>
+
+        <div class="arch-grid">
+          <div class="arch-card">
+            <div class="arch-badge">SERVERLESS SECURITY</div>
+            <h3>Fury Store API Integration</h3>
+            <p>
+              All external API requests are routed through <code>/.netlify/functions/fury-catalog</code>. API keys and secret tokens are stored strictly in Netlify Environment Variables (<code>FURY_STORE_API_KEY</code>, <code>FURY_STORE_BASE_URL</code>) and are never exposed in client-side code.
+            </p>
+            <div class="arch-status">Status: Scaffolding Ready (Awaiting Docs &amp; Credentials)</div>
+          </div>
+
+          <div class="arch-card">
+            <div class="arch-badge">ADMIN MODULES</div>
+            <h3>Admin-Ready Blueprint</h3>
+            <p>
+              Structured data schemas and administrative routes prepared for future database &amp; auth connection:
+            </p>
+            <ul class="arch-list">
+              <li>Game &amp; Category Management</li>
+              <li>Package &amp; Denomination Mapping</li>
+              <li>Automated Fury Store Price Sync</li>
+              <li>Order Management &amp; Status Tracking</li>
+            </ul>
+            <a href="admin/index.html" class="arch-link">View Admin Architecture Blueprint &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-block">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <span class="section-kicker">DIRECT SUPPORT</span>
+            <h2>NEED HELP WITH AN <span class="accent-pink">ORDER?</span></h2>
+            <p>Reach out directly to TARZO TOPUP for official pricing verification, bulk top-ups, or order tracking.</p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <span class="contact-label">WhatsApp Support</span>
+                <a href="https://wa.me/94704486076" target="_blank" rel="noopener noreferrer">+94 70 448 6076</a>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Email Support</span>
+                <a href="mailto:madhushanthanm416@gmail.com">madhushanthanm416@gmail.com</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-cta">
+            <a href="https://wa.me/94704486076" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              Chat on WhatsApp Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">TARZO <span class="accent-pink">TOPUP</span></span>
+        <p>Official Gaming Top-Up Storefront &bull; Sri Lanka</p>
+      </div>
+      <div class="footer-links">
+        <a href="#games">Games</a>
+        <a href="#packages">Packages</a>
+        <a href="#order">Order</a>
+        <a href="admin/index.html">Admin Architecture</a>
+        <a href="https://wa.me/94704486076" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+      <div class="footer-copy">
+        &copy; <span id="currentYear"></span> TARZO TOPUP. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
